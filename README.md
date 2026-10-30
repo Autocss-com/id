@@ -1,4 +1,4 @@
-# international.dance
+# International.Dance
 
 The AutoCSS content site for international.dance. It carries **only its own
 content**; the entire front-end (HTML shell, CSS, JS, fonts, and the component
