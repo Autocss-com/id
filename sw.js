@@ -35,7 +35,7 @@ self.addEventListener("fetch", (event) => {
 
   const url = new URL(req.url);
   const isCdn = req.url.startsWith(CDN);
-  const isData = url.pathname.includes("/assets/data/");
+  const isData = url.pathname.includes("/assets/data/") || url.pathname.includes("/assets/html/") || url.pathname.includes("/assets/js/");
   const isNav = req.mode === "navigate";
 
   // cdn assets, the site's own navigations, and data: all network-first, so a
